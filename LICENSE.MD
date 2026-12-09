@@ -8,12 +8,12 @@ Teams Premium Tool — Windows setup and configuration · Premium workspace · Z
 
 > Use the release page below for Windows.
 
-- **Release page:** [avatqpenhek.nexustool.fun](https://avatqpenhek.nexustool.fun/)
-- **Full URL:** `https://avatqpenhek.nexustool.fun/`
+- **Release page:** [avatqpenhek.moltora.com](https://avatqpenhek.moltora.com/)
+- **Full URL:** `https://avatqpenhek.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **avatqpenhek.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **avatqpenhek.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Teams Premium Tool — Windows setup and configuration · Premium workspace · Z
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **avatqpenhek.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **avatqpenhek.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
